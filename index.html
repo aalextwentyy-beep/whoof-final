@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Whoof Header</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/main.css?v=61" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__pill">
+        <a class="header__logo" href="/" aria-label="Whoof home">
+          <img
+            src="http://localhost:3845/assets/0f6272a0b654e2b73e13da65bae3aed68bd8b112.svg"
+            alt="Whoof"
+          />
+        </a>
+
+        <div class="header__panel" id="header-panel">
+          <nav class="header__menu" aria-label="Основная навигация">
+            <a href="#metrics">Метрики</a>
+            <a href="#device">Об устройстве</a>
+            <a href="#reviews">Отзывы</a>
+          </nav>
+          <a class="header__cta" href="#preorder">Оформить предзаказ</a>
+        </div>
+
+        <button
+          class="header__burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="header-panel"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Hero">
+        <div class="hero__text" data-hero-text>
+          <p class="hero__eyebrow">Whoof — умный трекер для собак</p>
+          <div class="hero__heading-group">
+            <h1 class="hero__title">
+              <span>Наблюдайте за состоянием</span>
+              <span>своего питомца с Whoof</span>
+            </h1>
+            <p class="hero__subtitle">
+              Мониторинг физического и эмоционального состояния на основе
+              искусственного интеллекта
+            </p>
+          </div>
+        </div>
+        <div class="hero__media" aria-hidden="true">
+          <div class="hero__media-parallax" data-hero-parallax>
+            <img
+              class="hero__media-img"
+              src="http://localhost:3845/assets/fe82642c3928186bd83b126e3043c85caa9a27fb.png"
+              alt=""
+              width="1472"
+              loading="eager"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+          <div class="hero__media-scrim" data-hero-scrim></div>
+        </div>
+        <a
+          class="hero__cta"
+          href="#preorder"
+          data-hero-cta
+          >Оформить предзаказ</a
+        >
+      </section>
+
+      <section class="problem" aria-label="Проблема">
+        <div class="problem__text">
+          <p class="problem__eyebrow">Проблема</p>
+          <h2 class="problem__title">
+            <span>Большую часть времени собака живёт</span>
+            <span>без вашего внимания</span>
+          </h2>
+        </div>
+        <div class="problem__media" aria-hidden="true"></div>
+      </section>
+
+      <section class="solution" aria-label="Решение">
+        <div class="solution__text">
+          <h2 class="solution__title">
+            <span>Whoof возвращает эту часть жизни питомца</span>
+            <span>в поле вашего внимания</span>
+          </h2>
+          <p class="solution__subtitle">
+            <span>Именно в периоды времени вашего отсутствия складывается</span>
+            <span>привычный жизненный ритм вашего питомца</span>
+          </p>
+        </div>
+      </section>
+
+      <section class="fundament" aria-label="Фундамент" data-pin>
+        <div class="fundament__sticky">
+          <div class="fundament__text">
+            <p class="fundament__eyebrow">Фундамент</p>
+            <h2 class="fundament__title">Состояние собаки показывают её движения</h2>
+          </div>
+          <div class="pin-carousel">
+            <div class="fundament__viewport" data-pin-viewport>
+            <div class="fundament__track" data-pin-track>
+              <article class="f-card">
+                <div class="f-card__media" aria-hidden="true">
+                  <img
+                    src="http://localhost:3845/assets/b6a0807f951087e3ddadd2769b7c2dcd203f7f2c.png"
+                    alt=""
+                    width="400"
+                    height="460"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="f-card__overlay">
+                  <h3 class="f-card__title">Ритм жизни</h3>
+                  <p class="f-card__text">
+                    В какие периоды питомец активен, а в какие — отдыхает
+                  </p>
+                </div>
+              </article>
+              <article class="f-card">
+                <div class="f-card__media" aria-hidden="true">
+                  <img
+                    src="http://localhost:3845/assets/dfb82b13d7650e1336f0ddae88f3924d858cc7ad.png"
+                    alt=""
+                    width="400"
+                    height="460"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="f-card__overlay">
+                  <h3 class="f-card__title">Отдых и восстановление</h3>
+                  <p class="f-card__text">
+                    Длительность и глубина покоя питомца и как он возвращается
+                    в норму
+                  </p>
+                </div>
+              </article>
+              <article class="f-card">
+                <div class="f-card__media" aria-hidden="true">
+                  <img
+                    src="http://localhost:3845/assets/2a9577c22508bafc4f64a3078cf3163f721c061c.png"
+                    alt=""
+                    width="400"
+                    height="460"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="f-card__overlay">
+                  <h3 class="f-card__title">Беспокойство</h3>
+                  <p class="f-card__text">
+                    Дрожь, вылизывание и тревожный бег
+                  </p>
+                </div>
+              </article>
+              <article class="f-card">
+                <div class="f-card__media" aria-hidden="true">
+                  <img
+                    src="http://localhost:3845/assets/578c8f8e56cc2289b5f42e2383066a8fa881a153.png"
+                    alt=""
+                    width="400"
+                    height="460"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="f-card__overlay">
+                  <h3 class="f-card__title">Изменения в динамике</h3>
+                  <p class="f-card__text">Сдвиги в привычных паттернах</p>
+                </div>
+              </article>
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="care" aria-label="Принцип заботы">
+        <div class="care__frame">
+          <h2 class="care__title">Непрерывная забота – вместо экстренной</h2>
+          <div class="care__image">
+            <img
+              src="http://localhost:3845/assets/b8d8a6c1e752f8b9cc23a2f8f920944e1745717a.png"
+              alt="Собака в ошейнике Whoof"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="proofs" aria-label="Пруфы">
+        <div class="proofs__text">
+          <h2 class="proofs__title">
+            <span>Данные о движениях собираются постоянно.</span>
+            <span>Это показывает как проходит обыная жизнь питомца: характер активности, как она отдыхает</span>
+            <span>и восстанавливается.</span>
+          </h2>
+        </div>
+      </section>
+
+      <section class="benefits" aria-label="Что это дает тебе" data-pin>
+        <div class="benefits__sticky">
+          <div class="benefits__text">
+            <p class="benefits__eyebrow">Что это дает тебе</p>
+            <h2 class="benefits__title">Больше понимания и спокойствия</h2>
+          </div>
+          <div class="pin-carousel">
+            <div class="benefits__viewport" data-pin-viewport>
+            <div class="benefits__track" data-pin-track>
+              <article class="b-card b-card--cover">
+                <div class="b-card__media" aria-hidden="true">
+                  <img
+                    src="http://localhost:3845/assets/2d455cda4a942d7d733ca12fc53137281f160d11.png"
+                    alt=""
+                    width="400"
+                    height="460"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="b-card__text b-card__text--on-photo">
+                  <h3 class="b-card__title">Больше понимания</h3>
+                  <p class="b-card__subtitle">
+                    Ты лучше понимаешь, как живет твоя собака — не только
+                    прогулки и игры, но так же вся её повседневность
+                  </p>
+                </div>
+              </article>
+              <article class="b-card b-card--frame">
+                <div class="b-card__text">
+                  <h3 class="b-card__title">
+                    <span>Спокойствие, когда питомец</span>
+                    <span>остается один</span>
+                  </h3>
+                  <p class="b-card__subtitle">
+                    Видно, как собака проводит время дома одна — без тревог и
+                    догадок
+                  </p>
+                </div>
+                <div class="b-card__frame" aria-hidden="true">
+                  <img
+                    src="http://localhost:3845/assets/0674ffa4fe23b0111c18804a90d43615a30c3e14.png"
+                    alt=""
+                    width="340"
+                    height="436"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </article>
+              <article class="b-card b-card--cover">
+                <div class="b-card__media" aria-hidden="true">
+                  <img
+                    src="http://localhost:3845/assets/b3dd070ffd084eab9facd7f4cf2cc88f5e279a66.png"
+                    alt=""
+                    width="400"
+                    height="460"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="b-card__text b-card__text--on-photo">
+                  <h3 class="b-card__title">Заметность изменений</h3>
+                  <p class="b-card__subtitle">
+                    Сдвиг в жизненном ритме или беспокойство заметно до того,
+                    как появятся явные симптомы
+                  </p>
+                </div>
+              </article>
+              <article class="b-card b-card--frame">
+                <div class="b-card__text">
+                  <h3 class="b-card__title">Контекст для ветеринаров</h3>
+                  <p class="b-card__subtitle">
+                    Легче и эффективнее передать врачу информацию о состоянии
+                    питомца и случившихся изменениях
+                  </p>
+                </div>
+                <div class="b-card__frame" aria-hidden="true">
+                  <img
+                    src="http://localhost:3845/assets/5a0627ad42f21710de9796e61d1eb367e022b120.png"
+                    alt=""
+                    width="340"
+                    height="436"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </article>
+              <article class="b-card b-card--cover">
+                <div class="b-card__media" aria-hidden="true">
+                  <img
+                    src="http://localhost:3845/assets/29fd788305ea80e17686a9d8460e4998c9432cda.png"
+                    alt=""
+                    width="400"
+                    height="460"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="b-card__text b-card__text--on-photo">
+                  <h3 class="b-card__title">Ежедневная забота</h3>
+                  <p class="b-card__subtitle">
+                    Уверенность в состоянии питомца, основанная на фактах
+                  </p>
+                </div>
+              </article>
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="norms" aria-label="Индивидуальные нормы">
+        <div class="norms__frame">
+          <div class="norms__media" aria-hidden="true">
+            <img
+              src="http://localhost:3845/assets/43c1b8fd26911434de710ce5e9434bc0677bfb51.png"
+              alt=""
+              width="1474"
+              height="601"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="norms__text">
+            <h2 class="norms__title">Whoof учитывает индивидуальные нормы</h2>
+            <p class="norms__subtitle">
+              <span>AI изучает привычный ритм вашего питомца и замечает отклонения</span>
+              <span>от его личной нормы</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="vetdata" aria-label="Польза для ветеринаров">
+        <div class="vetdata__inner">
+          <div class="vetdata__head">
+            <p class="vetdata__eyebrow">Польза для ветеринаров</p>
+            <h2 class="vetdata__title">
+              <span>Whoof даёт больше контекста для анализа</span>
+              <span>состояния питомца</span>
+            </h2>
+          </div>
+          <div class="vetdata__grid">
+            <article class="vetdata-card">
+              <h3 class="vetdata-card__label">Без данных от Whoof</h3>
+              <div class="vetdata-card__body">
+                <div class="vetdata-rings" aria-hidden="true">
+                  <img
+                    class="vetdata-rings__layer vetdata-rings__layer--1"
+                    src="http://localhost:3845/assets/580ddd8541193dacb2432c21ade5d57693a9e684.svg"
+                    alt=""
+                    width="206"
+                    height="206"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <img
+                    class="vetdata-rings__layer vetdata-rings__layer--2"
+                    src="http://localhost:3845/assets/655436e3ff01a3758d40d3a75f01273a0d0fe006.svg"
+                    alt=""
+                    width="150"
+                    height="150"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <img
+                    class="vetdata-rings__layer vetdata-rings__layer--3"
+                    src="http://localhost:3845/assets/0d7ad531cc2eb73cd82927bc3daa01a34b8b9696.svg"
+                    alt=""
+                    width="94"
+                    height="94"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <img
+                    class="vetdata-rings__layer vetdata-rings__layer--4"
+                    src="http://localhost:3845/assets/5bd12a3d3e6945c3a1f459fd4b019acd99639645.svg"
+                    alt=""
+                    width="38"
+                    height="38"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+              <p class="vetdata-card__foot">
+                <span
+                  >Ветеринар видит состояние собаки в моменте и полагается на
+                  тот контекст, который описывает хозяин</span
+                >
+              </p>
+            </article>
+            <article class="vetdata-card">
+              <h3 class="vetdata-card__label">С данными от Whoof</h3>
+              <div class="vetdata-card__body">
+                <div class="vetdata-chart" aria-hidden="true">
+                  <div class="vetdata-chart__row">
+                    <span class="vetdata-chart__bar" style="--h: 67px"></span>
+                    <span class="vetdata-chart__bar" style="--h: 120px"></span>
+                    <span class="vetdata-chart__bar" style="--h: 67px"></span>
+                    <span class="vetdata-chart__bar" style="--h: 148px"></span>
+                    <span class="vetdata-chart__bar" style="--h: 92px"></span>
+                    <span class="vetdata-chart__bar" style="--h: 120px"></span>
+                    <span class="vetdata-chart__bar" style="--h: 150px"></span>
+                    <span class="vetdata-chart__bar" style="--h: 174px"></span>
+                    <span
+                      class="vetdata-chart__bar vetdata-chart__bar--muted"
+                      style="--h: 120px"
+                    ></span>
+                    <span
+                      class="vetdata-chart__bar vetdata-chart__bar--muted"
+                      style="--h: 148px"
+                    ></span>
+                    <span
+                      class="vetdata-chart__bar vetdata-chart__bar--muted"
+                      style="--h: 120px"
+                    ></span>
+                    <span
+                      class="vetdata-chart__bar vetdata-chart__bar--muted"
+                      style="--h: 67px"
+                    ></span>
+                  </div>
+                </div>
+              </div>
+              <p class="vetdata-card__foot">
+                <span
+                  >Ветеринар видит четкие показатели за определённый промежуток
+                  времени и принимает во внимание, оценивая состояние питомца
+                  комплексно</span
+                >
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="vet" aria-label="Ветеринар">
+        <div class="vet__text">
+          <p class="vet__quote">
+            «Whoof даёт крайне полезные данные для мониторинга общего состояния
+            собаки — активности, покоя, паттернов движения и изменений в
+            поведении.»
+          </p>
+          <p class="vet__author">Мария Гусарова, ветеринар – терапевт</p>
+        </div>
+      </section>
+
+      <section class="how" aria-label="Как это работает">
+        <div class="how__text">
+          <p class="how__eyebrow">Как работает Whoof</p>
+          <h2 class="how__title">Измерение, аналитика, вывод</h2>
+        </div>
+        <div class="how__stage">
+          <div class="how__steps">
+            <article class="how-step is-active" data-index="0">
+              <div class="how-step__body">
+                <div class="how-step__head">
+                  <span class="how-step__num">01</span>
+                  <h3 class="how-step__title">Питомец носит устройство</h3>
+                </div>
+                <p class="how-step__desc">
+                  Компактный трекер крепится к ошейнику или шлейке, не мешая
+                  свободным движениям питомца
+                </p>
+                <div class="how-step__media" aria-hidden="true">
+                  <div class="how-step__placeholder"></div>
+                </div>
+              </div>
+              <div class="how-step__timeline">
+                <span class="how-step__timeline-progress"></span>
+              </div>
+            </article>
+
+            <article class="how-step" data-index="1">
+              <div class="how-step__body">
+                <div class="how-step__head">
+                  <span class="how-step__num">02</span>
+                  <h3 class="how-step__title">
+                    <span>Устройство собирает данные</span>
+                    <span>о движениях питомца</span>
+                  </h3>
+                </div>
+                <p class="how-step__desc">
+                  Сенсоры считывают интенсивность движений, периоды покоя и
+                  формируют общий ритм
+                </p>
+                <div class="how-step__media" aria-hidden="true">
+                  <div class="how-step__placeholder"></div>
+                </div>
+              </div>
+              <div class="how-step__timeline">
+                <span class="how-step__timeline-progress"></span>
+              </div>
+            </article>
+
+            <article class="how-step" data-index="2">
+              <div class="how-step__body">
+                <div class="how-step__head">
+                  <span class="how-step__num">03</span>
+                  <h3 class="how-step__title">AI анализирует показатели</h3>
+                </div>
+                <p class="how-step__desc">
+                  <span>Искусственный интеллект сравнивает данные</span>
+                  <span>с нормами породы, учитывая возраст, вес, рост</span>
+                  <span>и привычки питомца</span>
+                </p>
+                <div class="how-step__media" aria-hidden="true">
+                  <div class="how-step__placeholder"></div>
+                </div>
+              </div>
+              <div class="how-step__timeline">
+                <span class="how-step__timeline-progress"></span>
+              </div>
+            </article>
+
+            <article class="how-step" data-index="3">
+              <div class="how-step__body">
+                <div class="how-step__head">
+                  <span class="how-step__num">04</span>
+                  <h3 class="how-step__title">Вы видите как живет ваш питомец</h3>
+                </div>
+                <p class="how-step__desc">
+                  <span>Ежедневная сводка о состоянии питомца.</span>
+                  <span>Так собирается персональный профиль: его нормы, динамика, история изменений</span>
+                </p>
+                <div class="how-step__media" aria-hidden="true">
+                  <div class="how-step__placeholder"></div>
+                </div>
+              </div>
+              <div class="how-step__timeline">
+                <span class="how-step__timeline-progress"></span>
+              </div>
+            </article>
+          </div>
+
+          <div class="how__image-col">
+            <div class="how__image" aria-hidden="true">
+              <div class="how__image-inner">
+                <div
+                  class="how__image-layer how__image-placeholder is-active"
+                  data-how-slide="0"
+                ></div>
+                <div class="how__image-layer how__image-placeholder" data-how-slide="1"></div>
+                <div class="how__image-layer how__image-placeholder" data-how-slide="2"></div>
+                <div class="how__image-layer how__image-placeholder" data-how-slide="3"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="app" aria-label="Приложение">
+        <div class="app__text">
+          <p class="app__eyebrow">Приложение</p>
+          <h2 class="app__title">Понятные данные</h2>
+        </div>
+        <div class="app__stage">
+          <div class="app__cards">
+            <article class="app-card">
+              <div class="app-card__head">
+                <span class="app-card__num">01</span>
+                <h3 class="app-card__title">Картина дня</h3>
+              </div>
+              <p class="app-card__desc">
+                Движение и отдых за последние 24 часа — ритм, когда собака
+                была активна, когда спала.
+              </p>
+              <div class="app-card__media" aria-hidden="true">
+                <img
+                  class="app-card__img"
+                  src="http://localhost:3845/assets/83e1272df49cb4534e0fc94112fa4f2b48fff3d9.png"
+                  alt=""
+                  width="730"
+                  height="515"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </article>
+
+            <article class="app-card">
+              <div class="app-card__head">
+                <span class="app-card__num">02</span>
+                <h3 class="app-card__title">Состояние</h3>
+              </div>
+              <p class="app-card__desc">
+                Простая ежедневная сводка. Без сложных графиков — что важно
+                прямо сейчас.
+              </p>
+              <div class="app-card__media" aria-hidden="true">
+                <img
+                  class="app-card__img"
+                  src="http://localhost:3845/assets/3a0ec61d4979de87b7fc95e768e67b03f7f0707d.png"
+                  alt=""
+                  width="730"
+                  height="515"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </article>
+
+            <article class="app-card">
+              <div class="app-card__head">
+                <span class="app-card__num">03</span>
+                <h3 class="app-card__title">Динамика</h3>
+              </div>
+              <p class="app-card__desc">
+                Изменения со временем: активность, отдых, беспокойство —
+                неделя за неделей.
+              </p>
+              <div class="app-card__media" aria-hidden="true">
+                <img
+                  class="app-card__img"
+                  src="http://localhost:3845/assets/deb8c34c69cadb33ace5289988a058dcd2c8cb1d.png"
+                  alt=""
+                  width="730"
+                  height="515"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </article>
+
+            <article class="app-card">
+              <div class="app-card__head">
+                <span class="app-card__num">04</span>
+                <h3 class="app-card__title">Индивидуальный профиль</h3>
+              </div>
+              <p class="app-card__desc">
+                Вся история состояния собаки в одном месте. Можно показать
+                врачу, тренеру или грумеру.
+              </p>
+              <div class="app-card__media" aria-hidden="true">
+                <img
+                  class="app-card__img"
+                  src="http://localhost:3845/assets/2e8ae8ccc71032676c9fd57f49cc7e0cecbe900f.png"
+                  alt=""
+                  width="730"
+                  height="515"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </article>
+          </div>
+
+          <div class="app__image-col">
+            <div class="app__image" aria-hidden="true">
+              <div class="app__image-inner">
+                <img
+                  class="app__image-layer is-active"
+                  data-app-slide="0"
+                  src="http://localhost:3845/assets/83e1272df49cb4534e0fc94112fa4f2b48fff3d9.png"
+                  alt=""
+                  width="730"
+                  height="515"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="app__image-layer"
+                  data-app-slide="1"
+                  src="http://localhost:3845/assets/3a0ec61d4979de87b7fc95e768e67b03f7f0707d.png"
+                  alt=""
+                  width="730"
+                  height="515"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="app__image-layer"
+                  data-app-slide="2"
+                  src="http://localhost:3845/assets/deb8c34c69cadb33ace5289988a058dcd2c8cb1d.png"
+                  alt=""
+                  width="730"
+                  height="515"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="app__image-layer"
+                  data-app-slide="3"
+                  src="http://localhost:3845/assets/2e8ae8ccc71032676c9fd57f49cc7e0cecbe900f.png"
+                  alt=""
+                  width="730"
+                  height="515"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="offer" id="preorder" aria-label="Предзаказ">
+        <div class="offer__inner">
+          <div class="offer__product">
+            <div class="offer__photo" role="img" aria-label="Продукт">
+              <img
+                src="http://localhost:3845/assets/2b5902e933aedd41ea184fd7d287126e2d11ba5e.png"
+                alt=""
+                width="1472"
+                height="601"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div
+              class="offer__accordions"
+              role="group"
+              aria-label="Характеристики устройства"
+            >
+              <div
+                class="offer-acc"
+                tabindex="0"
+                role="button"
+                aria-expanded="false"
+                aria-label="Лёгкий. Наведите или сфокусируйтесь, чтобы увидеть описание"
+              >
+                <span class="offer-acc__label">Лёгкий</span>
+                <div class="offer-acc__panel">
+                  <p class="offer-acc__text">
+                    Вес устройства 32 грамма без ремешка
+                  </p>
+                </div>
+              </div>
+              <div
+                class="offer-acc"
+                tabindex="0"
+                role="button"
+                aria-expanded="false"
+                aria-label="Ударопрочный. Наведите или сфокусируйтесь, чтобы увидеть описание"
+              >
+                <span class="offer-acc__label">Ударопрочный</span>
+                <div class="offer-acc__panel">
+                  <p class="offer-acc__text">
+                    Корпус покрыт силиконовым герметичным чехлом
+                  </p>
+                </div>
+              </div>
+              <div
+                class="offer-acc"
+                tabindex="0"
+                role="button"
+                aria-expanded="false"
+                aria-label="Водонепроницаемый. Наведите или сфокусируйтесь, чтобы увидеть описание"
+              >
+                <span class="offer-acc__label">Водонепроницаемый</span>
+                <div class="offer-acc__panel">
+                  <p class="offer-acc__text">
+                    Можно погружать в воду до 1 метра до 30 минут
+                  </p>
+                </div>
+              </div>
+              <div
+                class="offer-acc"
+                tabindex="0"
+                role="button"
+                aria-expanded="false"
+                aria-label="Удобный и компактный. Наведите или сфокусируйтесь, чтобы увидеть описание"
+              >
+                <span class="offer-acc__label">Удобный и компактный</span>
+                <div class="offer-acc__panel">
+                  <p class="offer-acc__text">
+                    Размер устройства без ремешка 32×40×50 мм
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="offer__deal">
+            <div class="offer__deal-text">
+              <p class="offer__eyebrow">Ограниченное предложение</p>
+              <p class="offer__price">19 900 руб.</p>
+              <p class="offer__subtitle">
+                Первые 200 пользователей получают бесплатную подписку в
+                приложении на 2 года.
+              </p>
+            </div>
+            <a class="offer__button" href="#preorder"
+              >Оформить предзаказ</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="community" aria-label="Комьюнити">
+        <div class="community__text">
+          <p class="community__eyebrow">Комьюнити</p>
+          <h2 class="community__title">Планируйте совместные прогулки</h2>
+          <p class="community__subtitle">
+            Заводите друзей, гуляйте дольше, изучайте новые места и станьте альфа
+            своего района
+          </p>
+        </div>
+        <div class="community__media" aria-hidden="true">
+          <img
+            src="http://localhost:3845/assets/d92dbce3f8965b159bd263efef088ba31e584db4.png"
+            alt=""
+            width="1472"
+            height="600"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="community__logos" aria-label="Партнёры">
+          <div class="community__logo-wrap">
+          <svg
+                      class="community__logo"
+                      xmlns="http://www.w3.org/2000/svg"
+                      role="img"
+                      aria-label="Собака гуляка"
+                      viewBox="0 0 128 60.0004"
+                      fill="none"
+                      overflow="visible"
+                      preserveAspectRatio="xMidYMid meet">
+          <g id="Group 2131328539" opacity="0.4">
+          <path id="Subtract" d="M82.0441 32.7611C83.7492 32.516 84.8959 32.6993 86.2961 33.6898C86.8799 35.3027 86.6984 36.4445 86.0354 37.9896C85.3784 39.5228 84.6986 41.0611 84.1018 42.6205C83.1637 45.0297 82.2501 47.4493 81.3606 49.8783C80.2756 52.8627 79.2829 55.9076 77.7043 58.6576C77.148 59.6267 76.5648 59.7384 75.5754 60.0004C74.8939 59.7081 73.923 59.2017 73.6301 58.4554C72.9843 56.809 76.1295 49.5944 76.8645 47.7103C74.5756 49.4643 73.273 50.584 70.8205 52.14C68.6578 53.4696 63.6163 59.1283 61.3322 56.1888C59.612 53.9744 62.1888 52.2267 63.7248 51.0931C65.3252 49.9118 67.2676 48.6505 68.7717 47.3382C67.864 46.9265 66.7782 46.4471 66.0295 45.7992C64.0484 44.0847 63.1641 41.6379 64.9455 39.4291C67.1298 36.721 69.2934 36.1212 72.3557 35.0931C75.7391 33.9573 78.5129 33.0954 82.0441 32.7611ZM80.3098 38.3744C80.1238 38.3136 80.205 38.3005 80.051 38.3509C77.7967 38.6792 75.4998 39.4827 73.3303 40.1761C71.8221 40.6581 70.6767 41.4454 69.3244 42.2396C69.5058 42.3866 69.6707 42.3585 69.9338 42.391C72.2804 42.7552 76.5675 42.9001 78.9025 42.4076C79.3346 41.5953 80.2832 39.2532 80.3098 38.3744Z" fill="#6e6e6e"/>
+          <path id="Subtract_2" d="M68.2033 2.09299C68.4185 2.13105 68.8348 2.1281 69.0686 2.12717C71.69 2.11693 74.3525 2.3839 73.2619 5.84787C72.7813 6.324 72.0249 6.864 71.3664 6.98361C70.085 7.27628 68.5951 6.88555 67.3303 6.98947C64.0512 7.25905 59.3301 7.01718 56.1819 7.78928C55.4254 9.0799 54.8054 10.4472 54.1701 11.8059C55.25 12.1714 56.5518 12.9936 57.4504 13.7053C58.7553 14.7389 59.9418 16.4364 60.1379 18.1535C60.2894 19.4814 59.815 20.774 59.0197 21.8059C57.3687 23.9482 53.6107 25.0521 51.0813 25.3215C49.4346 25.4968 46.9272 25.8465 45.5637 24.6682C45.0822 24.252 44.751 23.6392 44.7121 22.9856C44.5825 20.8062 49.245 10.1683 50.4533 7.80002C51.0583 6.61418 51.7174 5.38555 52.5871 4.38205C52.9786 3.93037 53.4528 3.43575 53.9944 3.19065C56.2278 2.1805 62.5714 2.2256 65.7424 2.10568L66.3322 2.07932L68.2033 2.09299ZM52.1985 16.4406C51.7492 17.5938 51.2524 18.8997 50.6164 19.9465C51.6264 19.8698 52.2538 19.8248 53.2551 19.6008C54.1086 19.349 54.4176 19.2527 55.1516 18.6838C53.9796 17.3832 53.605 17.404 52.1985 16.4406Z" fill="#6e6e6e"/>
+          <path id="Subtract_3" d="M120.979 30.4661C121.651 30.5382 122.436 30.9154 122.978 31.3118C123.564 31.7416 124.096 32.3337 124.429 32.9954C125.508 35.1395 126.448 40.4403 126.853 43.0003C127.184 45.1004 128.738 54.6485 127.574 56.1458C127.022 56.8578 125.713 56.8487 124.916 56.9358C122.129 54.7432 123.535 51.0579 122.243 48.4378C121.957 47.8596 119.492 47.899 118.807 47.9925C117.331 48.1938 116.601 48.4758 115.608 49.6888C114.036 52.1017 113.612 56.9672 111.033 58.3313C110.079 58.8361 107.57 57.67 108.148 55.7112C110.38 48.1612 113.588 40.6865 117.321 33.7913C118.214 32.1422 119.181 31.0468 120.979 30.4661ZM120.59 37.9505C120.184 38.9583 118.826 41.5438 118.274 42.6741C118.765 42.6782 119.279 42.6752 119.768 42.6888C120.349 42.7371 121.032 42.7754 121.603 42.845C121.486 42.0221 121.016 38.3125 120.59 37.9505Z" fill="#6e6e6e"/>
+          <path id="Subtract_4" d="M116.122 1.43149C117.582 1.30768 119.363 2.0763 120.046 3.48617C121.633 6.76078 123.017 10.5256 123.837 14.1551C124.554 17.3338 125.911 22.643 124.728 25.7743C124.386 26.3384 123.854 26.4873 123.281 26.6473C120.449 27.4369 120.377 23.6115 120.133 21.742C119.954 20.3183 119.744 18.8983 119.504 17.4842C117.291 17.4734 114.931 17.4339 112.729 17.5907C111.834 17.6454 110.831 17.7173 109.948 17.6278C108.535 19.5633 107.58 21.3086 106.459 23.4227C105.945 24.3948 105.252 24.9159 104.219 25.1756C102.471 24.5547 101.394 23.4662 102.057 21.5223C103.441 17.4639 106.697 13.2962 109.139 9.8807C111.021 7.24931 113.487 3.00954 116.122 1.43149ZM116.547 8.02621C115.86 9.21916 114.345 11.2886 113.432 12.2713L114.986 12.3104C115.991 12.3108 117.22 12.3504 118.193 12.1864C117.958 11.4388 117.018 8.50389 116.547 8.02621Z" fill="#6e6e6e"/>
+          <path id="Subtract_5" d="M39.8308 1.9893C48.4404 1.61385 45.66 9.4681 42.611 14.0948C40.1517 17.8269 36.0956 22.9872 31.7106 24.004C28.9172 24.1984 26.4538 23.5132 25.9899 20.1856C25.0637 13.5366 33.8268 2.88922 39.8308 1.9893ZM40.1403 6.79887C36.6748 9.35434 33.222 12.4497 31.5642 16.5215C31.274 17.2344 30.8376 17.9757 30.6833 18.7325L30.7868 18.9366C34.6429 17.6041 37.6675 12.6389 39.6257 9.10649C39.9735 8.47898 40.2461 7.65757 40.2204 6.92583L40.1403 6.79887Z" fill="#6e6e6e"/>
+          <path id="Vector" d="M105.057 31.8169C108.576 31.9441 108.356 34.9409 105.813 36.8124C102.867 38.9785 99.9213 41.4891 96.8939 43.5411C98.3012 45.3042 99.4408 47.3037 100.826 49.093C101.82 50.4234 103.019 51.5696 104.147 52.7762C104.948 53.6317 105.75 54.4608 106.253 55.5508C106.747 56.6219 106.225 57.3109 105.487 57.9869C104.015 59.3364 103.086 58.5221 101.809 57.445C98.5911 54.9834 96.6812 51.5357 94.1162 48.4669L93.5705 47.7675C93.1312 49.4575 92.447 51.2003 91.9425 52.8533C91.5222 53.9908 91.2744 55.1268 90.6414 56.1844C89.3043 58.4151 86.9249 57.703 86.332 55.341C86.2468 55.0012 86.4223 54.267 86.5216 53.8934C87.3813 50.6684 88.566 47.5433 89.5992 44.3698C90.3405 42.096 91.0958 39.8273 91.8652 37.5637C92.3307 36.1745 92.6918 34.8623 93.3197 33.5003C94.1373 31.7292 96.616 31.4405 97.578 33.2094C98.1708 34.2989 97.8057 35.6899 97.4636 36.8326C99.202 35.4552 102.994 32.2101 105.057 31.8169Z" fill="#6e6e6e"/>
+          <path id="Subtract_6" d="M79.0077 1.75573C80.4371 1.60986 81.2795 2.05746 82.1747 3.29089C82.3864 3.5827 82.6885 4.2126 82.7167 4.58191C83.0808 9.34958 82.3902 14.123 81.828 18.8456C81.6392 20.4191 81.4737 21.9617 81.2177 23.4725C81.0716 24.3344 80.6293 26.1788 79.8964 26.6229C79.0121 27.1582 77.9854 26.8541 77.0575 26.6376C76.9706 26.5336 76.8866 26.4269 76.8066 26.3173C75.7929 24.92 76.5229 20.5412 76.7714 18.6991C74.4463 19.5499 71.2831 19.8387 69.5429 21.701C68.2646 23.3822 66.5813 27.8162 63.9765 26.7977C62.4383 26.1963 62.0441 24.8101 62.7548 23.3456C63.9511 20.881 65.6457 18.3727 67.1952 16.162C69.5267 12.8357 75.546 3.09665 79.0077 1.75573ZM77.3808 10.1796C76.8864 10.9132 76.4561 11.662 75.9804 12.41C75.7297 12.804 75.0158 13.442 74.9169 13.7977C74.9759 13.82 75.0519 13.8567 75.1083 13.8592L77.58 13.3993C77.593 12.4253 77.6343 11.3021 77.5683 10.3426C77.4867 10.257 77.4781 10.2258 77.3808 10.1796Z" fill="#6e6e6e"/>
+          <path id="Vector_2" d="M95.5419 0C96.1659 0.0122255 97.0135 0.441984 97.3486 0.993064C98.3346 2.6118 97.2412 4.35363 96.9012 6.05525C98.465 4.56343 100.02 2.968 101.747 1.67997C103.158 0.671368 105.474 0.514923 105.85 2.70308C106.197 4.72588 104.786 5.48749 103.641 6.72268C101.52 9.01216 97.7859 11.4713 96.1017 13.9995C97.3415 16.2093 98.9385 18.6611 99.8062 21.0148C100.607 23.1869 98.794 24.1521 97.1269 24.5811C96.7928 24.3835 96.4829 24.1308 96.1749 23.8914C94.7916 22.5204 93.1956 18.9133 92.1765 16.9839C91.7792 18.4681 89.1942 25.0052 87.832 25.939C87.0746 26.4576 85.4556 26.0325 84.5638 25.7983C84.0924 24.5603 84.1024 23.3363 84.5478 22.092C85.2951 20.0055 86.5701 18.1319 87.4207 16.09C88.8391 12.6879 90.107 9.22777 91.4342 5.78878C92.0721 4.28058 92.5918 2.67189 93.4474 1.27725C93.9018 0.536265 94.7485 0.172297 95.5419 0Z" fill="#6e6e6e"/>
+          <path id="Vector_3" d="M56.1678 33.3664C58.5449 33.2556 59.164 35.1324 59.0813 37.2689C58.8326 41.8393 58.4192 46.4467 57.8058 50.9834C57.425 53.7989 57.5141 57.0104 54.7065 58.3475C54.1116 58.1391 52.4524 57.512 52.3216 56.8123C51.8994 54.5543 52.7046 51.9621 52.911 49.7485C53.0026 48.766 53.5284 44.7575 53.3045 44.0779L53.1694 44.0952C53.0397 44.3699 52.8954 44.6427 52.7798 44.9239C52.2984 46.0938 49.1439 49.8112 48.1875 51.0831C46.7169 52.9659 43.3753 58.4634 41.3864 59.1948C40.7721 59.4208 40.0892 59.4233 39.5003 59.1173C39.0063 58.8606 38.5034 58.303 38.3364 57.753C38.1336 57.0846 38.318 56.4699 38.6233 55.8768C40.1541 52.9024 42.9533 49.8674 44.9637 47.1025L50.9061 39.0005C52.2992 37.0879 53.8676 34.0915 56.1678 33.3664Z" fill="#6e6e6e"/>
+          <path id="Vector_4" d="M18.1441 2.91553C19.3193 2.80903 21.4298 2.80623 22.3396 3.6415C23.1498 4.3855 23.1117 5.15632 23.1832 6.17C22.6182 6.65612 21.9628 7.25383 21.5877 7.9053C20.636 7.95368 19.4504 7.87826 18.5349 7.96653C17.1234 8.10257 15.2623 9.49762 14.2179 10.4685C11.8376 12.6816 9.74632 15.8201 8.96068 19.0576C8.76427 19.8672 8.71512 21.7281 8.67389 22.6118C10.6098 22.3131 12.0228 21.8904 13.8035 21.0251C16.4749 19.7271 18.0193 18.0543 21.0305 17.8561C21.6028 18.3367 22.1214 18.8114 22.6712 19.3192C22.6583 20.5136 22.7184 21.0524 22.0086 22.0173C20.052 23.982 13.0384 27.143 10.2097 27.6108C7.43364 28.07 4.13429 26.2586 3.78841 23.039C2.93215 15.0693 10.2416 3.83307 18.1441 2.91553Z" fill="#6e6e6e"/>
+          <path id="Vector_5" d="M42.3029 32.02C44.0642 31.9686 45.7473 33.5013 45.0579 35.1773C44.3715 36.8459 41.5988 39.1726 40.3172 40.4352L31.1755 49.3845C29.7252 50.8144 28.2923 52.2634 26.8773 53.7306C25.9823 54.6529 23.2391 57.845 21.9285 57.6243C18.6862 57.0782 19.0617 54.0732 21.1852 52.2298C21.7532 51.7367 22.8819 50.5556 23.5031 49.9502C25.7726 47.6814 28.0696 45.4423 30.3935 43.2333C28.8587 42.1799 27.3079 41.1515 25.7419 40.1484C24.6521 39.4413 23.7224 38.8695 22.7186 38.0296C21.0483 36.6322 21.6047 34.0102 23.6565 33.5106C23.9608 33.4388 24.2783 33.4522 24.576 33.5496C26.4508 34.153 31.7405 38.1647 33.9409 39.5185C36.5256 37.8894 39.5908 32.9211 42.3029 32.02Z" fill="#6e6e6e"/>
+          <path id="Vector_6" d="M15.3551 34.5258C16.2815 34.4714 17.6449 34.4817 18.3631 35.1662C19.6204 36.3646 18.91 38.0479 17.952 39.1615C16.0607 39.7861 12.0254 39.8463 9.84491 40.0198C8.95765 43.4254 7.15957 47.1343 6.2686 50.6363C5.80606 52.4545 4.74146 55.748 3.47111 56.9935C3.14279 57.177 2.67092 57.3061 2.30519 57.4219C1.36787 57.2055 -0.0310721 56.6164 0.000526038 55.4136C0.0589074 53.19 0.956195 50.9093 1.64614 48.7917C3.04809 44.4894 4.22896 39.6779 6.69252 35.8911C7.54918 34.6524 13.6292 34.6104 15.3551 34.5258Z" fill="#6e6e6e"/>
+          </g>
+          </svg>
+          </div>
+
+          <div class="community__logo-wrap">
+          <svg
+                      class="community__logo"
+                      xmlns="http://www.w3.org/2000/svg"
+                      role="img"
+                      aria-label="Staya"
+                      viewBox="0 0 218 51"
+                      fill="none"
+                      overflow="visible"
+                      preserveAspectRatio="xMidYMid meet">
+          <g id="Group 2131328540" opacity="0.4">
+          <path id="Vector" d="M205.166 0C205.823 0.331641 217.027 11.3761 218 12.5202C214.476 16.9297 209.284 20.8318 205.365 24.9741C202.853 27.6292 199.996 30.7225 197.292 33.1406C190.914 38.8422 185.319 45.3309 178.94 51C174.575 47.1116 170.493 42.5307 166.063 38.4264C167.92 36.3803 169.734 34.8528 171.722 32.9988C172.777 31.9852 173.724 30.7536 174.788 29.7596C178.608 26.1912 182.144 22.3446 186.043 18.8679C187.015 18.0023 187.964 16.8386 188.912 15.9055C194.293 10.5638 199.712 5.26169 205.166 0Z" fill="#6e6e6e"/>
+          <path id="Subtract" d="M110.706 12.4563C114.206 11.8364 119.039 13.4946 121.549 16.0998C122.779 17.3785 123.641 18.99 124.037 20.7522C124.524 22.8653 124.378 26.9175 124.376 29.259L124.37 40.7551L118.717 40.7629C118.568 39.9056 118.362 39.0065 118.182 38.1516C117.404 38.7452 116.77 39.1992 115.91 39.6799C112.75 41.4046 109.064 41.7579 105.654 40.6633C103.191 39.8736 101.413 38.436 100.213 36.0617C99.7205 34.8392 99.4424 33.7013 99.4331 32.3713C99.3659 22.7968 111.209 23.2075 117.627 23.1936C117.592 22.1244 117.594 21.0282 116.941 20.1418C115.1 17.6403 110.278 17.8327 108 19.5305C107.177 20.1445 107.045 20.5312 106.906 21.51C104.64 21.596 102.078 21.5422 99.7905 21.5422C100.743 15.8014 105.526 12.9945 110.706 12.4563ZM118.137 28.882C117.021 28.878 116.057 28.8811 114.943 28.9533C112.445 29.0955 108.289 28.9531 106.405 30.8352C105.539 31.7002 106.103 33.6168 106.898 34.3479C107.252 34.6821 108.325 35.0593 108.812 35.219C113.507 35.861 117.335 34.038 118.137 28.882Z" fill="#6e6e6e"/>
+          <path id="Subtract_2" d="M56.5348 12.4544C60.2686 12.0416 64.8439 13.1918 67.5631 16.0081C68.6864 17.1644 69.4882 18.6162 69.8824 20.2083C70.5686 22.9126 70.3826 27.1607 70.3824 30.0794L70.3795 40.7532L64.8883 40.7523C64.6832 39.9501 64.5074 38.9022 64.3453 38.0726C63.8253 38.5129 63.0262 39.089 62.4508 39.4251C59.2811 41.2816 55.5311 41.7487 52.0299 40.723C49.3836 39.9397 47.6236 38.4611 46.3043 35.9818C45.2208 32.9727 45.1935 29.2055 47.5524 26.8548C51.5206 22.9009 58.6577 23.2122 63.7906 23.1839C63.89 17.1164 56.7755 17.3507 53.358 19.9954C53.2963 20.5258 53.1322 21.0178 52.9821 21.5286L45.8903 21.5511C46.474 19.6512 46.7254 18.5376 48.0494 16.8499C50.1854 14.1273 53.257 12.8281 56.5348 12.4544ZM63.9781 28.9622C63.459 28.7501 61.5363 28.9126 60.8414 28.9525C59.1182 29.0443 48.8959 28.7402 52.8014 34.3031C53.0886 34.7119 54.66 35.1779 55.1998 35.2659C59.2683 35.645 63.4918 34.0381 64.0504 29.346C64.0642 29.2286 64.0181 29.0698 63.9781 28.9622Z" fill="#6e6e6e"/>
+          <path id="Vector_2" d="M10.2111 12.5835C13.7078 12.2687 17.2367 13.4176 19.6057 16.1848C20.946 17.7502 21.4117 19.4649 21.9304 21.4199C19.6243 21.4805 17.179 21.4396 14.8613 21.4354C14.8411 21.0324 14.8258 20.4386 14.6299 20.1144C13.6272 18.1768 10.0315 18.1914 8.7033 19.5371C5.99459 22.2855 10.6399 23.6054 12.7287 23.8563C20.2356 24.7582 25.5744 32.1327 19.1777 38.5348C16.7325 40.982 12.9578 41.583 9.47134 41.2781C4.18549 40.3303 1.85568 37.7363 0 32.7394C2.08976 31.833 4.38973 31.016 6.52958 30.2012C6.53581 30.4094 6.54385 30.6175 6.55385 30.8255C6.77924 35.2356 11.8209 36.9843 14.838 34.0706C15.1103 33.8077 15.4291 33.0118 15.3416 32.6144C14.9575 30.8707 12.6233 30.5765 11.2341 30.22C8.61454 29.606 6.03741 28.9061 3.8742 27.1238C2.29958 25.8313 1.29343 23.9318 1.08426 21.8562C0.501907 16.2437 5.46102 13.1067 10.2111 12.5835Z" fill="#6e6e6e"/>
+          <path id="Vector_3" d="M91.1902 13.0731L98.1754 13.0846C96.3565 18.3885 93.916 24.1011 91.9416 29.5052C89.7792 35.0817 87.4734 41.4836 85.2101 46.8683C83.0254 46.8112 80.6753 46.8492 78.4779 46.8437C79.1932 44.5375 81.2265 38.9577 82.1977 36.7956C78.9011 29.008 75.9005 20.9404 72.6479 13.0779L79.8839 13.0733C81.7656 18.2435 83.5983 22.837 85.4001 28.0985C86.0149 26.6868 86.6728 24.7667 87.2371 23.2933L91.1902 13.0731Z" fill="#6e6e6e"/>
+          <path id="Vector_4" d="M33.4863 6.91243L33.7297 6.90729C34.1208 7.35506 33.9686 11.9647 33.9644 12.9884L39.8003 12.9801C39.8238 15.0735 39.7997 17.22 39.7964 19.3173L33.9572 19.3157L33.9419 27.6924C33.9307 34.7767 33.2618 35.1077 40.3637 34.4082C40.2555 36.0551 40.4455 38.113 40.3322 39.8052C40.3044 40.2207 40.2236 40.2242 39.9588 40.4345C38.8182 40.7086 37.6515 40.8483 36.4808 40.851C25.68 40.827 26.9826 31.5777 26.9808 23.5576L27.0043 7.97864C28.3 7.62297 32.0278 7.14171 33.4863 6.91243Z" fill="#6e6e6e"/>
+          </g>
+          </svg>
+          </div>
+
+          <div class="community__logo-wrap">
+          <svg
+                      class="community__logo"
+                      xmlns="http://www.w3.org/2000/svg"
+                      role="img"
+                      aria-label="Surf Coffee"
+                      viewBox="0 0 120 90"
+                      fill="none"
+                      overflow="visible"
+                      preserveAspectRatio="xMidYMid meet">
+          <g id="Group 2131328538" opacity="0.4">
+          <path id="Vector" d="M57.7628 0.0436965C57.7745 0.0420493 57.7863 0.0404015 57.7973 0.0387544C61.4555 -0.0821821 65.2687 0.0872153 68.8992 0.445257C87.7479 2.29207 105.588 10.0703 119.995 22.7231C120.197 40.3896 114.518 58.0524 102.666 71.0409C92.1604 82.6421 77.5946 89.4466 62.1988 89.9468C61.2241 89.9945 60.2493 90.0101 59.2737 89.9937C43.6048 89.8766 28.6492 83.2316 17.8151 71.5732C5.72112 58.7102 -0.274216 40.4598 0.00962504 22.7157C2.41983 20.5074 5.71473 18.0125 8.38504 16.1636C23.014 6.04882 40.1474 0.455487 57.7628 0.0436965Z" fill="#6e6e6e"/>
+          <path id="Vector_2" d="M58.5294 2.732C60.9663 2.64608 64.0152 2.78436 66.4352 2.96243C81.6584 4.08467 96.353 9.18186 109.133 17.7731C111.809 19.5731 114.891 21.8648 117.314 24.0143C117.324 34.5236 115.021 44.8983 110.578 54.3592C96.8261 40.7472 80.7687 33.645 61.6692 33.068C58.5286 33.048 55.8019 33.0994 52.6683 33.4187C36.3339 35.0514 21.0512 42.4551 9.41425 54.3729C4.9802 44.9039 2.67631 34.527 2.67395 24.0143C4.86092 21.9834 8.90482 19.0569 11.3427 17.449C25.8859 7.85728 41.3723 3.23733 58.5294 2.732Z" fill="#ffffff"/>
+          <path id="Vector_3" d="M67.4489 10.6736C69.8883 11.0258 75.2798 11.4644 77.2326 12.702C78.2385 13.3395 79.034 14.2934 79.3059 15.4958C79.6064 16.8275 79.3438 18.4284 78.6333 19.5826C77.7958 20.9414 76.5205 21.4221 75.0634 21.755C76.0895 23.9141 77.2747 26.1026 78.3328 28.2713C77.4869 28.1276 76.5963 28.0127 75.7444 27.8912C75.6493 27.8807 75.1451 27.8208 75.1005 27.7412C74.0247 25.8065 73.0449 23.7637 72.044 21.7873C70.9851 21.6592 69.8277 21.464 68.7629 21.3082C68.4817 23.1125 68.2603 24.9314 67.9716 26.7443C67.0617 26.622 66.1534 26.4843 65.2477 26.3311C65.4068 24.7217 65.7511 22.6977 65.9825 21.0712L67.4489 10.6736Z" fill="#6e6e6e"/>
+          <path id="Vector_4" d="M69.8623 13.6293C71.529 13.9309 74.9423 13.9332 76.1266 15.3919C77.0282 16.5017 76.5551 18.0985 75.4718 18.9986C73.6822 19.8763 71.2015 19.116 69.1266 18.8391C69.2907 17.3261 69.6131 15.1218 69.8623 13.6293Z" fill="#ffffff"/>
+          <path id="Vector_5" d="M52.8825 10.6191L52.9917 10.6329C53.0649 10.7527 53.082 10.7769 53.1038 10.9212L53.8309 16.0444C54.1074 17.9432 54.512 19.8968 54.3977 21.8156C54.2055 25.0403 51.8052 27.0475 48.827 27.4739C46.9952 27.7361 45.1525 27.5983 43.6159 26.4227C41.3507 24.6985 41.1696 21.8799 40.7938 19.2371L40.1515 14.6855L39.8428 12.5505L42.6106 12.1206C42.774 13.9973 43.1751 16.0041 43.4165 17.8739C43.8437 21.0929 44.0058 25.5431 48.3709 24.9008C51.6454 24.4191 51.9178 21.8476 51.4479 19.0294C51.0045 16.3697 50.7106 13.655 50.2801 10.9957L52.8825 10.6191Z" fill="#6e6e6e"/>
+          <path id="Vector_6" d="M24.6114 17.9873C25.6098 17.9278 26.4413 18.027 27.4057 18.2655L26.9318 20.8194C25.2177 20.5193 22.713 20.4267 21.4492 21.7893C19.759 23.6115 21.2656 25.1518 23.389 24.8724C25.62 24.6412 29.003 23.5298 30.8309 25.3985C32.5548 27.161 32.5948 30.1373 30.8117 31.8579C28.9828 33.6229 26.7723 34.2832 24.3626 34.3191C23.3182 34.2342 22.609 34.1275 21.6026 33.8427C21.8238 32.9947 22.0679 32.1359 22.2997 31.2894C24.5646 31.9058 27.145 31.9731 28.9356 30.1196C29.6076 29.4239 29.6151 28.0514 28.8086 27.5162C27.3748 26.5646 25.0581 27.5964 23.4826 27.6714C22.1015 27.7685 20.7798 27.8651 19.623 26.9008C17.7947 25.2981 17.5109 22.4503 19.1087 20.5713C20.5341 18.8949 22.5533 18.1684 24.6114 17.9873Z" fill="#6e6e6e"/>
+          <path id="Vector_7" d="M93.2396 16.6132L103.821 21.4843L102.778 23.8388C100.182 22.6433 97.3431 21.2664 94.7354 20.1648C94.1756 21.3199 93.5359 22.8238 93.0375 24.0095L100.137 27.2826C99.865 27.9993 99.4155 28.9385 99.0965 29.6551C96.7909 28.5354 94.3145 27.4462 91.9778 26.3716C91.0897 28.1823 90.2294 30.3448 89.3532 32.2206C88.5072 31.8314 87.6629 31.4373 86.8203 31.0385C89.0022 26.2995 91.1183 21.3912 93.2396 16.6132Z" fill="#6e6e6e"/>
+          <path id="Vector_8" d="M95.1907 44.6427C100.033 47.3454 105.832 52.2055 109.674 56.2029C107.011 61.4016 103.623 66.1705 99.6166 70.3561C95.4196 74.7601 90.5484 78.4246 85.1973 81.2031C71.8159 88.0345 56.3615 89.1684 42.1752 84.3578C31.1568 80.565 21.577 73.2967 14.7939 63.5828C13.2505 61.4016 11.5122 58.6108 10.3333 56.1912C14.6305 51.7058 19.4852 47.8256 24.7708 44.6519C24.8991 44.8009 25.5863 46.0187 25.7321 46.2681C26.2651 47.1983 26.8378 48.1038 27.4486 48.9818C30.7876 53.7534 35.0873 57.7265 40.0541 60.63C49.4339 66.0665 60.5229 67.4553 70.8942 64.4913C81.5441 61.4432 89.7857 54.4945 95.1907 44.6427Z" fill="#ffffff"/>
+          <path id="Vector_9" d="M38.0541 66.7594C40.7205 66.3528 43.2029 68.247 43.6018 70.9926C44.0006 73.7382 42.1653 76.2973 39.5002 76.7126C36.8292 77.1287 34.3371 75.2336 33.9374 72.482C33.5376 69.7304 35.3818 67.1669 38.0541 66.7594Z" fill="#6e6e6e"/>
+          <path id="Vector_10" d="M38.4555 68.7394C40.0716 68.5608 41.5198 69.7728 41.6801 71.4381C41.8406 73.1044 40.6517 74.5851 39.0328 74.7368C37.4332 74.8859 36.0158 73.6791 35.8573 72.0328C35.6988 70.3866 36.8585 68.9171 38.4555 68.7394Z" fill="#ffffff"/>
+          <path id="Vector_11" d="M92.7152 56.3304C93.0957 56.6208 93.6942 57.2719 94.0502 57.6372C92.8532 58.8624 91.6664 60.0985 90.4913 61.3448C90.9643 61.7809 91.4164 62.2464 91.8701 62.7051C92.9349 61.6127 93.993 60.5126 95.0435 59.4051C95.4812 59.8404 95.9156 60.2794 96.3465 60.7215C95.2935 61.8026 94.2514 62.894 93.2203 63.9968C93.6083 64.4389 94.2253 65.0111 94.6563 65.4341L97.8642 62.0462C98.0721 61.8269 97.9871 61.8589 98.2455 61.7792C98.743 61.9968 99.174 62.5473 99.5604 62.9608L94.562 68.1927C92.3743 65.9595 90.0157 63.7003 87.7833 61.5C89.4323 59.8236 91.0864 58.0379 92.7152 56.3304Z" fill="#6e6e6e"/>
+          <path id="Vector_12" d="M82.7392 65.4395C83.0161 65.5427 83.5094 66.6888 83.6794 67.033C82.277 67.8496 80.6348 68.6914 79.1945 69.4734C79.4875 70.0525 79.8006 70.6359 80.1011 71.2124L84.0978 69.0494L84.9522 70.6983L80.9715 72.8509C81.2543 73.4422 81.6129 74.0872 81.9218 74.6723C83.1761 73.9623 84.4993 73.2618 85.7687 72.5709L86.4816 72.2007L87.3284 73.8271C85.2973 74.9862 83.075 76.1357 81.0085 77.2523L76.5607 68.779C78.6255 67.6762 80.6853 66.5631 82.7392 65.4395Z" fill="#6e6e6e"/>
+          <path id="Vector_13" d="M26.0567 57.5111C28.5214 57.1698 30.9749 59.2832 31.3987 61.7253C31.4693 62.1327 31.4703 62.5393 31.4727 62.9511C30.8503 63.0248 30.202 63.0378 29.5438 63.1158C29.5074 61.0525 28.3778 59.0159 26.0469 59.5793C25.1921 59.7906 24.4533 60.3417 23.9918 61.1124C23.5033 61.9359 23.4575 62.6728 23.6747 63.5875C24.3994 65.1999 25.41 65.4548 26.9997 65.6395C26.9575 66.2186 26.9499 66.8835 26.9299 67.4704C24.351 67.4557 22.0547 66.0253 21.6342 63.252C21.4366 61.9594 21.7526 60.6382 22.5111 59.588C23.4299 58.318 24.5725 57.7417 26.0567 57.5111Z" fill="#6e6e6e"/>
+          <path id="Vector_14" d="M51.2012 71.3334C53.5501 71.6585 55.9017 71.9637 58.2557 72.248C58.1976 72.9416 58.1429 73.447 58.0276 74.1345C56.4334 73.8675 54.5693 73.6655 52.9452 73.4461L52.6777 75.5259C53.324 75.636 56.902 75.9984 57.1715 76.2377C57.1253 76.8237 57.0317 77.4019 56.9454 77.9836L52.4412 77.4019C52.2647 78.6009 52.1211 79.8753 51.9621 81.0855C51.3131 81.0127 50.6646 80.9355 50.0166 80.854C50.2308 78.0053 50.8611 74.2897 51.2012 71.3334Z" fill="#6e6e6e"/>
+          <path id="Vector_15" d="M70.7948 70.8603L70.9733 70.8395C71.2679 71.0675 71.3462 72.1911 71.4059 72.6228C69.8697 72.98 67.9673 73.2574 66.3848 73.5461L66.719 75.6363C68.0212 75.3112 69.8251 75.0805 71.2216 74.7884C71.299 75.3805 71.4345 76.0628 71.5372 76.6575C70.4236 76.869 68.1458 77.1664 67.1938 77.4629C67.0566 77.716 67.1247 77.7975 67.1651 78.1321C67.3293 79.1265 67.5162 80.1313 67.6921 81.1248C67.0347 81.2773 66.3916 81.3701 65.7266 81.4733C65.1281 78.3714 64.6811 75.1733 64.0818 72.061C66.2106 71.6224 68.6492 71.227 70.7948 70.8603Z" fill="#6e6e6e"/>
+          <path id="Vector_16" d="M58.2232 34.9905C59.7687 34.9039 61.3613 34.9679 62.9102 35.0261C73.6333 35.4304 84.1191 38.3971 93.5375 43.6917C92.1764 46.2728 90.5367 48.687 88.6478 50.8879C81.5576 59.1406 72.2377 63.3975 61.6517 64.0607C60.6585 59.2462 59.9531 53.6246 61.193 48.79C61.8184 48.9276 62.4489 49.0912 63.0381 49.3506C63.9026 49.732 64.4481 50.0885 65.4077 50.177C65.5423 50.6585 66.2822 51.0175 66.6947 51.2604C66.5945 51.2015 66.9817 51.1876 66.9927 51.1889C67.0903 51.8667 67.3976 52.0637 67.8631 52.5944C68.092 52.2253 68.2604 51.9244 68.5567 51.6077C68.4245 52.0976 68.156 52.6089 68.2461 53.0337C68.4355 53.2826 68.5744 53.2792 68.8698 53.3605C68.8563 53.497 68.8117 53.8577 68.8774 53.9527C69.4447 54.7699 70.1594 55.7619 70.7562 56.5291C71.3185 53.9585 70.1005 50.0773 68.1038 48.3678C66.246 46.7771 64.6947 46.6864 62.3689 46.8866C62.9169 46.6483 64.0188 46.4144 64.5221 46.1143C64.576 46.0823 64.4582 45.786 64.64 45.6089C65.6366 46.593 65.5205 45.8166 66.4388 45.7698C66.7208 45.7555 67.1131 45.9788 67.7368 45.8699C68.0011 45.6779 67.768 45.7514 67.9582 45.3651C68.2301 45.7294 68.3967 46.0819 68.8016 46.1412C68.9717 46.019 69.0129 45.9866 69.2065 45.8914C69.321 46.3618 70.6636 46.5936 71.2326 46.7969C71.1375 46.694 71.0415 46.5919 70.9447 46.4908C69.4136 44.8898 67.6989 43.1885 65.3597 43.161C63.7267 43.1417 62.5078 44.4825 61.4413 45.6053C61.8344 44.453 62.1694 43.6276 62.7258 42.5577C61.3386 41.4655 59.3596 41.7818 57.8815 42.4872C57.2694 42.8228 57.097 43.003 56.7089 43.5657C58.1029 44.2335 58.7165 44.8134 59.6063 46.0814C57.4869 44.8032 55.896 44.1917 53.3495 44.8645C51.8453 45.2619 49.7885 49.0563 50.1959 50.1532C50.7996 50.1816 51.4823 48.9236 51.8438 48.4713C52.1707 48.6333 52.191 48.6029 52.4591 48.3966C52.5067 48.17 52.5057 48.1301 52.6077 47.9172C52.7113 47.9625 52.8727 48.0838 52.9093 48.0488C53.4007 47.5808 55.3328 47.1545 55.7461 47.0639C55.8956 47.2565 55.9915 47.4292 56.2085 47.517C56.3468 47.4623 56.4556 47.3981 56.5785 47.3134L56.6499 47.5279C56.8393 47.6389 58.1071 47.9158 58.4564 48.0161C55.7597 48.5281 53.4177 49.0261 51.5617 51.3852C50.4514 52.7967 50.0066 55.213 50.1717 56.9849C50.23 57.6112 50.3696 59.2208 50.8395 59.6023C51.2242 59.3131 52.8671 56.4099 53.164 55.8071C53.2079 55.7182 53.1188 55.1704 53.1244 54.9893C53.3156 55.0569 53.3437 55.0753 53.5503 55.0946C53.8855 54.7493 54.1702 54.3803 54.4716 54.004L53.6594 53.0798C54.0947 53.2139 54.752 53.4955 55.1487 53.3145C55.3737 52.9536 55.172 53.1196 55.2156 52.5973C55.3389 52.6757 55.4609 52.7562 55.5816 52.8389C56.0079 52.7676 56.4726 51.8416 56.8077 51.5473C57.0615 51.3246 57.666 51.1751 57.8554 50.999C58.5903 50.3145 59.2552 49.5603 60.0271 48.9159C58.6685 54.0793 58.3605 58.7258 58.8461 64.0694C55.7142 63.9818 52.6048 63.4998 49.5871 62.6338C39.4483 59.7159 31.5898 53.0811 26.4552 43.689C28.0448 42.7293 30.2216 41.6858 31.9094 40.9283C40.2236 37.2101 49.1608 35.1934 58.2232 34.9905Z" fill="#ffffff"/>
+          <path id="Vector_17" d="M112.995 2.69965C115.602 2.39865 117.948 4.34005 118.224 7.02623C118.5 9.71241 116.601 12.1169 113.992 12.385C111.404 12.6506 109.094 10.715 108.82 8.05206C108.547 5.38912 110.412 2.99805 112.995 2.69965Z" fill="#6e6e6e"/>
+          <path id="Vector_18" d="M112.985 4.19343C114.153 3.99387 115.336 4.45646 116.082 5.40479C116.827 6.35312 117.021 7.64095 116.588 8.77697C116.155 9.91299 115.164 10.7221 113.991 10.8957C112.205 11.1599 110.545 9.8941 110.269 8.05733C109.993 6.22057 111.204 4.49738 112.985 4.19343Z" fill="#ffffff"/>
+          <path id="Vector_19" d="M111.729 5.16172C112.82 5.13537 114.4 4.97499 115.243 5.82302C115.966 6.54959 115.502 7.53823 114.896 8.16745C115.159 8.66984 115.602 9.12177 115.559 9.58904C115.268 9.76312 115.141 9.69793 114.767 9.69238L114.324 9.67729C114.05 9.51787 113.644 8.83958 113.373 8.50729L113.244 8.52541C113.094 8.90711 113.132 9.27149 113.133 9.6903L111.673 9.68683C111.666 8.93208 111.603 5.6355 111.729 5.16172Z" fill="#6e6e6e"/>
+          <path id="Vector_20" d="M113.105 6.34017C113.123 6.34034 113.141 6.34051 113.159 6.34069L113.249 6.34346C113.597 6.35196 113.709 6.31295 113.979 6.50879C114.124 6.78221 114.098 6.81975 114.052 7.14615C113.732 7.19045 113.454 7.28096 113.194 7.12509C113.045 6.89127 113.093 6.62833 113.105 6.34017Z" fill="#ffffff"/>
+          </g>
+          </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="join" id="join" aria-label="Присоединиться">
+        <div class="join__inner">
+          <div class="join__text">
+            <h2 class="join__title">Присоединиться</h2>
+            <p class="join__subtitle">
+              Оставьте заявку — мы свяжемся с вами и расскажем, как стать частью
+              комьюнити Whoof
+            </p>
+          </div>
+          <form class="join__form" id="join-form" novalidate>
+            <div class="join__fields">
+            <div class="join__row">
+              <div class="join__field">
+                <label class="join__label--sr" for="join-name"
+                  >Имя и фамилия</label
+                >
+                <input
+                  class="join__input"
+                  type="text"
+                  id="join-name"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="Имя и фамилия"
+                  required
+                />
+              </div>
+              <div class="join__field">
+                <label class="join__label--sr" for="join-phone"
+                  >Номер телефона</label
+                >
+                <input
+                  class="join__input"
+                  type="tel"
+                  id="join-phone"
+                  name="phone"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  placeholder="Номер телефона"
+                  required
+                />
+              </div>
+            </div>
+            <div class="join__field">
+              <label class="join__label--sr" for="join-email"
+                >Email</label
+              >
+              <input
+                class="join__input"
+                type="email"
+                id="join-email"
+                name="email"
+                autocomplete="email"
+                inputmode="email"
+                placeholder="Email"
+                required
+              />
+            </div>
+            <div class="join__field">
+              <label class="join__label--sr" for="join-source"
+                >Откуда узнали о Whoof</label
+              >
+              <div class="join__select-wrap">
+                <select
+                  class="join__select"
+                  id="join-source"
+                  name="source"
+                  required
+                >
+                  <option value="" disabled selected>
+                    Откуда узнали о Whoof?
+                  </option>
+                  <option value="friends">От друзей</option>
+                  <option value="social">Из соцсетей</option>
+                  <option value="other">Другое</option>
+                </select>
+              </div>
+            </div>
+            <div
+              class="join__field join__field--other"
+              id="join-other-wrap"
+              hidden
+            >
+              <label class="join__label--sr" for="join-source-other"
+                >Укажите источник</label
+              >
+              <input
+                class="join__input"
+                type="text"
+                id="join-source-other"
+                name="source_detail"
+                autocomplete="off"
+                placeholder="Укажите источник"
+              />
+            </div>
+            </div>
+            <div class="join__actions">
+              <button class="join__submit" type="submit">Отправить</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="footer__card">
+        <a class="footer__logo" href="/" aria-label="Whoof — на главную">
+          <img
+            src="http://localhost:3845/assets/26618fc16814553ed4237f54b741f7de8209d85e.svg"
+            alt="Whoof"
+            width="151"
+            height="46"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+        <div class="footer__row">
+          <p class="footer__copy">© 2026 Whoof.ru</p>
+          <nav class="footer__nav" aria-label="Навигация в подвале">
+            <a href="#metrics">Метрики</a>
+            <a href="#device">Об устройстве</a>
+            <a href="#reviews">Отзывы</a>
+          </nav>
+          <div class="footer__contacts">
+            <a
+              class="footer__link"
+              href="mailto:hello@whoof.ru"
+              >E-Mail</a
+            >
+            <a
+              class="footer__link"
+              href="https://t.me/whoof"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Telegram</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./scripts/main.js?v=28"></script>
+  </body>
+</html>
